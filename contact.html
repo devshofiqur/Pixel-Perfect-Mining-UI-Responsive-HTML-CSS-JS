@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Hawthorne &amp; Cole Strategic Advisory</title>
+<meta name="description" content="Schedule a consultation with Hawthorne & Cole. Reach our New York office by phone, email, or the form below.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="Hawthorne & Cole — Home">
+      <span class="brand-mark" aria-hidden="true">H&amp;C</span>
+      <span class="brand-text"><strong>Hawthorne &amp; Cole</strong><span>Strategic Advisory</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">Schedule a Call</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=2000&q=80');">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-angle-right"></i> Contact</p>
+      <h1>Let's discuss your next decision.</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+
+        <div class="info-card-list reveal">
+          <p class="eyebrow">Get in Touch</p>
+          <h2 style="margin-bottom:24px;">We respond within one business day.</h2>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><h4>Office</h4><p>220 Exchange Place, Suite 1400<br>New York, NY 10005</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-phone"></i></div>
+            <div><h4>Phone</h4><p>+1 (212) 555-0148<br>Mon–Fri, 9:00 AM – 6:00 PM ET</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div><h4>Email</h4><p>contact@hawthornecole.com<br>partners@hawthornecole.com</p></div>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fa-solid fa-linkedin-in fa-brands"></i></div>
+            <div><h4>LinkedIn</h4><p>Follow our latest perspectives on strategy and governance.</p></div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal reveal-delay-1" novalidate>
+          <p class="eyebrow">Schedule a Consultation</p>
+          <h3 style="margin-bottom:28px;">Tell us about your engagement.</h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" required>
+              <span class="form-error">Please enter your name.</span>
+            </div>
+            <div class="form-group">
+              <label for="companyName">Company</label>
+              <input type="text" id="companyName" name="companyName" required>
+              <span class="form-error">Please enter your company name.</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required>
+              <span class="form-error">Please enter a valid email address.</span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="serviceInterest">Service of Interest</label>
+            <select id="serviceInterest" name="serviceInterest" required>
+              <option value="">Select a service</option>
+              <option value="strategy">Strategy &amp; Growth</option>
+              <option value="financial">Financial Advisory</option>
+              <option value="operations">Operations &amp; Performance</option>
+              <option value="risk">Risk &amp; Governance</option>
+              <option value="other">Not Sure Yet</option>
+            </select>
+            <span class="form-error">Please select a service.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Tell Us About the Decision in Front of You</label>
+            <textarea id="message" name="message" required></textarea>
+            <span class="form-error">Please share a few details about your engagement.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Message</button>
+
+          <div class="form-success">
+            <i class="fa-solid fa-circle-check"></i> Thank you — your message has been received. A partner will respond within one business day.
+          </div>
+        </form>
+
+      </div>
+
+      <div class="map-frame reveal">
+        <iframe src="https://maps.google.com/maps?q=220%20Exchange%20Place%2C%20New%20York%2C%20NY&t=&z=14&ie=UTF8&iwloc=&output=embed" title="Map showing Hawthorne & Cole office location in New York" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Frequently Asked</p>
+        <h2>Before you reach out.</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">What size of company do you typically work with? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Most clients range from mid-market enterprises to large private and publicly held companies, typically $50M to $2B in annual revenue. We scope each engagement individually rather than working from a fixed minimum.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How long does a typical engagement run? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Diagnostic engagements typically run six to eight weeks. Implementation support, where requested, is scoped separately and can extend over several quarters depending on scope.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do you work with companies outside the United States? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes. While our office is based in New York, our advisory team has led engagements across North America, Europe and parts of Asia, often in partnership with local counsel.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How is an engagement priced? <i class="fa-solid fa-plus"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">We scope and price each engagement as a fixed-fee project based on its goals, not hourly billing. You'll receive a clear proposal before any work begins.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-mark" aria-hidden="true">H&amp;C</span>
+          <span class="brand-text"><strong>Hawthorne &amp; Cole</strong><span>Strategic Advisory</span></span>
+        </a>
+        <p>Senior-led strategic, financial and operational advisory for enterprise leadership teams since 1994.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="service-detail.html">Strategy &amp; Growth</a></li>
+          <li><a href="service-detail.html">Financial Advisory</a></li>
+          <li><a href="service-detail.html">Operations &amp; Performance</a></li>
+          <li><a href="service-detail.html">Risk &amp; Governance</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Informed</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 220 Exchange Place, Suite 1400, New York, NY</li>
+          <li><i class="fa-solid fa-phone"></i> +1 (212) 555-0148</li>
+          <li><i class="fa-solid fa-envelope"></i> contact@hawthornecole.com</li>
+        </ul>
+        <form class="newsletter" onsubmit="return false;">
+          <label for="newsletterEmail5" class="sr-only" style="position:absolute;left:-9999px;">Email address</label>
+          <input type="email" id="newsletterEmail5" placeholder="Your email address">
+          <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> Dev &amp; Shofiqur. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
